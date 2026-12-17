@@ -144,6 +144,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3904-smallest-stable-index-ii](https://github.com/skjha1808/DSA-and-LeetCode-Solutions/tree/master/3904-smallest-stable-index-ii) |
 | [3942-minimum-operations-to-sort-a-permutation](https://github.com/skjha1808/DSA-and-LeetCode-Solutions/tree/master/3942-minimum-operations-to-sort-a-permutation) |
 | [4024-nearest-available-drone](https://github.com/skjha1808/DSA-and-LeetCode-Solutions/tree/master/4024-nearest-available-drone) |
+| [4107-count-valid-suffix-sorts-i](https://github.com/skjha1808/DSA-and-LeetCode-Solutions/tree/master/4107-count-valid-suffix-sorts-i) |
 ## Prefix Sum
 |  |
 | ------- |
@@ -264,6 +265,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1657-determine-if-two-strings-are-close](https://github.com/skjha1808/DSA-and-LeetCode-Solutions/tree/master/1657-determine-if-two-strings-are-close) |
 | [3016-minimum-number-of-pushes-to-type-word-ii](https://github.com/skjha1808/DSA-and-LeetCode-Solutions/tree/master/3016-minimum-number-of-pushes-to-type-word-ii) |
 | [3467-transform-array-by-parity](https://github.com/skjha1808/DSA-and-LeetCode-Solutions/tree/master/3467-transform-array-by-parity) |
+| [4107-count-valid-suffix-sorts-i](https://github.com/skjha1808/DSA-and-LeetCode-Solutions/tree/master/4107-count-valid-suffix-sorts-i) |
 ## Linked List
 |  |
 | ------- |
@@ -390,6 +392,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3718-smallest-missing-multiple-of-k](https://github.com/skjha1808/DSA-and-LeetCode-Solutions/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3731-find-missing-elements](https://github.com/skjha1808/DSA-and-LeetCode-Solutions/tree/master/3731-find-missing-elements) |
 | [3760-maximum-substrings-with-distinct-start](https://github.com/skjha1808/DSA-and-LeetCode-Solutions/tree/master/3760-maximum-substrings-with-distinct-start) |
+| [4107-count-valid-suffix-sorts-i](https://github.com/skjha1808/DSA-and-LeetCode-Solutions/tree/master/4107-count-valid-suffix-sorts-i) |
 ## String
 |  |
 | ------- |
