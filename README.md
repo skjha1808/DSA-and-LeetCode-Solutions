@@ -608,6 +608,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3871-count-commas-in-range-ii](https://github.com/skjha1808/DSA-and-LeetCode-Solutions/tree/master/3871-count-commas-in-range-ii) |
 | [3875-construct-uniform-parity-array-i](https://github.com/skjha1808/DSA-and-LeetCode-Solutions/tree/master/3875-construct-uniform-parity-array-i) |
 | [3876-construct-uniform-parity-array-ii](https://github.com/skjha1808/DSA-and-LeetCode-Solutions/tree/master/3876-construct-uniform-parity-array-ii) |
+| [4000-largest-integer-with-given-digit-sum](https://github.com/skjha1808/DSA-and-LeetCode-Solutions/tree/master/4000-largest-integer-with-given-digit-sum) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -715,6 +716,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3723-maximize-sum-of-squares-of-digits](https://github.com/skjha1808/DSA-and-LeetCode-Solutions/tree/master/3723-maximize-sum-of-squares-of-digits) |
 | [3727-maximum-alternating-sum-of-squares](https://github.com/skjha1808/DSA-and-LeetCode-Solutions/tree/master/3727-maximum-alternating-sum-of-squares) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/skjha1808/DSA-and-LeetCode-Solutions/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [4000-largest-integer-with-given-digit-sum](https://github.com/skjha1808/DSA-and-LeetCode-Solutions/tree/master/4000-largest-integer-with-given-digit-sum) |
 ## Quickselect
 |  |
 | ------- |
