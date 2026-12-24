@@ -3,10 +3,20 @@ public:
     int bulbSwitch(int n) {
         if(n==0) return 0;
 
-        int cnt=1;
-        for(int i=1;i<=n;i++){
-            if(cnt * cnt <= n) cnt++;
+        long long low = 0, high=n;
+        int ans=0;
+        while(low <= high){
+            long long mid = low + (high-low)/2;
+
+            if(mid * mid > n){
+                high = mid-1;
+            }
+            else if(mid * mid <= n){
+                ans = mid;
+                low = mid+1;
+            }
         }
-        return cnt-1;
+        
+        return ans;
     }
 };
